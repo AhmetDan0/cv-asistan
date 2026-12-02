@@ -25,7 +25,7 @@ services:
       - key: OPENROUTER_API_KEY
         sync: false
       - key: OPENROUTER_MODEL
-        value: google/gemma-4-31b-it:free
+        value: nvidia/nemotron-3-ultra-550b-a55b:free
       - key: ADMIN_PASSWORD
         sync: false
       - key: AUTH_SECRET

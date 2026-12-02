@@ -39,7 +39,7 @@ Ardından <http://localhost:3000> adresini açın; `/` otomatik olarak `/tr` vey
 | Değişken | Açıklama |
 | --- | --- |
 | `OPENROUTER_API_KEY` | OpenRouter API anahtarı (yalnızca sunucuda) |
-| `OPENROUTER_MODEL` | Model kimliği. Varsayılan: `google/gemma-4-31b-it:free` |
+| `OPENROUTER_MODEL` | Model kimliği. Varsayılan: `nvidia/nemotron-3-ultra-550b-a55b:free` |
 | `DATABASE_URL` | Postgres bağlantısı. Neon için `?sslmode=require` ekleyin |
 | `ADMIN_PASSWORD` | Admin paneli şifresi |
 | `AUTH_SECRET` | Oturum imzası için rastgele uzun dize |
@@ -108,5 +108,8 @@ gh repo create cv-asistan --public --source=. --push
   kalıcı bir sağlayıcıya (ör. Neon) geçin; `DATABASE_URL` dışında kod değişmez.
 - **OpenRouter ücretsiz modeller**: dakikada 20, günde 50 istek (hesaba 10$
   yüklenirse 1.000). Önbellek bu kotayı önemli ölçüde azaltır.
+- Hesapta **ZDR (zero data retention)** açıksa bazı ücretsiz modellerin uç
+  noktaları elenir. Varsayılan model ZDR ile çalışacak şekilde seçildi;
+  `OPENROUTER_MODEL` ile değiştirebilirsiniz.
 - Render ücretsiz web servisi 15 dakika trafik olmazsa uyur; ilk istek ~1 dakika
   sürebilir.
