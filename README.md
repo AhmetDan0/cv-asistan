@@ -77,14 +77,21 @@ Sistem istemi `src/lib/chat.ts` içinde tanımlıdır:
 
 ## Render'a dağıtım
 
-1. GitHub'a push edin (aşağıdaki komutlar).
-2. Render → **New + → Postgres** oluşturun, *Internal Database URL*'i kopyalayın.
-3. Render → **New + → Web Service**, repoyu bağlayın.
-   - Build command: `npm install && npm run build`
-   - Start command: `npm start`
-4. **Environment** bölümüne `.env.example` içindeki değişkenleri girin
-   (`NEXT_PUBLIC_SITE_URL` = Render URL'niz).
-5. Deploy sonrası `/api/health` ve `/tr` adreslerini kontrol edin.
+Repo kökündeki `render.yaml` bir Blueprint tanımlar: ücretsiz web servisi + ücretsiz
+Postgres birlikte kurulur ve `DATABASE_URL` otomatik bağlanır.
+
+1. Render → **New + → Blueprint** → `AhmetDan0/cv-asistan` reposunu seçin.
+2. Blueprint'i onaylayın. İstenen gizli değerleri girin:
+   - `OPENROUTER_API_KEY`
+   - `ADMIN_PASSWORD`
+   - `AUTH_SECRET` otomatik üretilir.
+3. Deploy tamamlanınca servis URL'sini açın. Site adresi `RENDER_EXTERNAL_URL`
+   üzerinden otomatik kullanılır; özel alan adı bağlarsanız `NEXT_PUBLIC_SITE_URL`
+   değişkenine `https://alanadiniz.com` ekleyip yeniden deploy edin.
+4. Kontrol: `/api/health` → `{"status":"ok"}`, `/tr` ve `/en` → 200.
+
+> Alternatif: **New + → Postgres** ve **New + → Web Service** ile manuel kurulum.
+> Build command `npm ci && npm run build`, start command `npm start`.
 
 ### GitHub CLI
 

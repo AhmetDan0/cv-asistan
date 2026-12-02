@@ -3,6 +3,7 @@ import { Instrument_Serif, Inter, JetBrains_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 
 import { isLocale, locales, type Locale } from "@/lib/i18n";
+import { siteUrl } from "@/lib/site";
 import { getMessages } from "@/messages";
 
 import "../globals.css";
@@ -41,7 +42,7 @@ export async function generateMetadata({
   const active: Locale = isLocale(locale) ? locale : "tr";
   const messages = getMessages(active);
 
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  const baseUrl = siteUrl();
 
   return {
     metadataBase: new URL(baseUrl),

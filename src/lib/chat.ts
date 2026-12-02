@@ -1,4 +1,5 @@
 import type { CvData } from "@/lib/cv";
+import { siteUrl } from "@/lib/site";
 
 const ENDPOINT = "https://openrouter.ai/api/v1/chat/completions";
 
@@ -54,7 +55,7 @@ export async function askAssistant({ system, message }: AskOptions): Promise<str
     throw new ChatError("missing-key", "OPENROUTER_API_KEY is not configured");
   }
 
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  const siteUrlValue = siteUrl();
 
   let response: Response;
   try {
@@ -63,7 +64,7 @@ export async function askAssistant({ system, message }: AskOptions): Promise<str
       headers: {
         Authorization: `Bearer ${apiKey}`,
         "Content-Type": "application/json",
-        "HTTP-Referer": siteUrl,
+        "HTTP-Referer": siteUrlValue,
         "X-Title": "Ahmet Danismant - Portfolio",
       },
       body: JSON.stringify({

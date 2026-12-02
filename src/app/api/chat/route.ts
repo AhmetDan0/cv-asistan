@@ -2,8 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { z } from "zod";
 
 import { buildCacheKey, readCache, writeCache } from "@/lib/cache";
-import { askAssistant, buildSystemPrompt, ChatError } from "@/lib/chat";
-import { getCv } from "@/lib/cv-store";
+import { askAssistant, buildSystemPrompt, ChatError } from "@/lib/chat";import { getCv } from "@/lib/cv-store";
 import { hitRateLimit } from "@/lib/rate-limit";
 
 export const runtime = "nodejs";
