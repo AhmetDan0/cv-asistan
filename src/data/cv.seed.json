@@ -1,0 +1,93 @@
+{
+  "name": "Ahmet Danişmant",
+  "title": {
+    "tr": "Yönetim Bilişim Sistemleri Öğrencisi",
+    "en": "Management Information Systems Student"
+  },
+  "tagline": {
+    "tr": "Boğaziçi Üniversitesi'nde öğrenim görüyor; React ve TypeScript ile web uygulamaları geliştiriyor.",
+    "en": "Studying at Boğaziçi University; building web applications with React and TypeScript."
+  },
+  "about": {
+    "tr": "İstanbul'da yaşıyorum ve Boğaziçi Üniversitesi Yönetim Bilişim Sistemleri bölümünde ikinci sınıf öğrencisiyim. C# ile başlayan programlama temelimi JavaScript ve TypeScript ile genişlettim; şu sıralar React üzerinde web uygulamaları geliştiriyorum. Öğrendiklerimi çalışan projelere dönüştürmeyi seviyorum.",
+    "en": "I live in Istanbul and I am a second-year Management Information Systems student at Boğaziçi University. I started with C# and extended that foundation with JavaScript and TypeScript; these days I build web applications with React. I enjoy turning what I learn into working projects."
+  },
+  "location": {
+    "tr": "İstanbul, Türkiye",
+    "en": "Istanbul, Türkiye"
+  },
+  "status": {
+    "tr": "Öğrenime devam ediyor",
+    "en": "Currently studying"
+  },
+  "links": {
+    "github": "https://github.com/AhmetDan0",
+    "linkedin": "https://www.linkedin.com/in/ahmet-danismant"
+  },
+  "education": {
+    "school": "Boğaziçi Üniversitesi",
+    "program": {
+      "tr": "Yönetim Bilişim Sistemleri",
+      "en": "Management Information Systems"
+    },
+    "degree": {
+      "tr": "Lisans",
+      "en": "Bachelor's degree"
+    },
+    "status": {
+      "tr": "2. sınıf",
+      "en": "2nd year"
+    }
+  },
+  "skills": [
+    {
+      "label": {
+        "tr": "Programlama Dilleri",
+        "en": "Programming Languages"
+      },
+      "items": ["C#", "JavaScript", "TypeScript"]
+    },
+    {
+      "label": {
+        "tr": "Frontend",
+        "en": "Frontend"
+      },
+      "items": ["React"]
+    }
+  ],
+  "projects": [
+    {
+      "name": {
+        "tr": "Task Manager",
+        "en": "Task Manager"
+      },
+      "description": {
+        "tr": "Kullanıcı hesabıyla giriş yapılabilen; görev ekleme, silme ve görev durumunu değiştirme özellikleri sunan web uygulaması.",
+        "en": "A web application with user account login that lets users add and remove tasks and change their status."
+      },
+      "stack": ["React", "TypeScript"],
+      "url": ""
+    },
+    {
+      "name": {
+        "tr": "Kütüphane Bilgi Yönetim Sistemi",
+        "en": "Library Information Management System"
+      },
+      "description": {
+        "tr": "Kütüphanedeki kitapları listeleyen, kitap ekleme ve çıkarma işlemlerini yöneten sistem.",
+        "en": "A system that lists the books in a library and manages adding and removing books."
+      },
+      "stack": ["C#"],
+      "url": ""
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "tr": "İngilizce",
+        "en": "English"
+      },
+      "level": "B2"
+    }
+  ]
+}
