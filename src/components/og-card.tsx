@@ -7,8 +7,8 @@ export function OgCard() {
         display: "flex",
         flexDirection: "column",
         justifyContent: "space-between",
-        background: "#17130e",
-        color: "#f2ece1",
+        background: "#0b1f3a",
+        color: "#ffffff",
         padding: "64px 72px",
         fontFamily: "sans-serif",
       }}
@@ -21,12 +21,12 @@ export function OgCard() {
           fontSize: 22,
           letterSpacing: 4,
           textTransform: "uppercase",
-          color: "#a49a88",
+          color: "#b8c7dc",
         }}
       >
         <span>Portfolyo · 2026</span>
-        <span style={{ display: "flex", alignItems: "center", gap: 12, color: "#e4694a" }}>
-          <span style={{ width: 44, height: 2, background: "#e4694a" }} />
+        <span style={{ display: "flex", alignItems: "center", gap: 12, color: "#8fb4ff" }}>
+          <span style={{ width: 44, height: 2, background: "#8fb4ff" }} />
           Boğaziçi Üniversitesi
         </span>
       </div>
@@ -43,14 +43,14 @@ export function OgCard() {
         >
           <span>Ahmet</span>
           <span>
-            Danişmant<span style={{ color: "#e4694a" }}>.</span>
+            Danişmant<span style={{ color: "#8fb4ff" }}>.</span>
           </span>
         </div>
         <div
           style={{
             marginTop: 28,
             fontSize: 28,
-            color: "#a49a88",
+            color: "#b8c7dc",
           }}
         >
           Yönetim Bilişim Sistemleri Öğrencisi · React · TypeScript
@@ -62,14 +62,14 @@ export function OgCard() {
           display: "flex",
           alignItems: "flex-end",
           justifyContent: "space-between",
-          borderTop: "2px solid #322d26",
+          borderTop: "2px solid #1e3a5f",
           paddingTop: 24,
           fontSize: 22,
-          color: "#a49a88",
+          color: "#b8c7dc",
         }}
       >
         <span>CV verisiyle yanıtlayan asistan</span>
-        <span style={{ color: "#e4694a" }}>github.com/AhmetDan0</span>
+        <span style={{ color: "#8fb4ff" }}>github.com/AhmetDan0</span>
       </div>
     </div>
   );

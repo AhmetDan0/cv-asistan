@@ -27,7 +27,7 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const themeScript = `(function(){try{var stored=localStorage.getItem("theme");var prefers=window.matchMedia("(prefers-color-scheme: dark)").matches;document.documentElement.dataset.theme=stored==="dark"||stored==="light"?stored:(prefers?"dark":"light");}catch(e){}})();`;
+const themeScript = `(function(){try{var stored=localStorage.getItem("theme");document.documentElement.dataset.theme=stored==="dark"||stored==="light"?stored:"light";}catch(e){}})();`;
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));

@@ -43,8 +43,6 @@ export const en: Messages = {
     journeyNote: "The order that leads from C# fundamentals to building interfaces with React.",
     assistantKicker: "04 — Assistant",
     assistantTitle: "Explore the CV by asking",
-    assistantNote:
-      "The assistant below answers using only the CV data on this site.",
   },
   chat: {
     title: "CV Assistant",
@@ -61,7 +59,6 @@ export const en: Messages = {
       "What is he studying?",
       "Is there any contact info?",
     ],
-    disclaimer: "Answers are based only on the CV data.",
   },
   project: {
     personal: "Personal project",

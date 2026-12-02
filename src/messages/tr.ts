@@ -31,7 +31,6 @@ export type Messages = {
     journeyNote: string;
     assistantKicker: string;
     assistantTitle: string;
-    assistantNote: string;
   };
   chat: {
     title: string;
@@ -42,7 +41,6 @@ export type Messages = {
     error: string;
     limit: string;
     suggested: string[];
-    disclaimer: string;
   };
   project: { personal: string; stack: string };
   journey: { name: string; note: string }[];
@@ -92,8 +90,6 @@ export const tr: Messages = {
     journeyNote: "C# temelinden React ile arayüz geliştirmeye uzanan sıra.",
     assistantKicker: "04 — Asistan",
     assistantTitle: "CV'yi konuşarak keşfet",
-    assistantNote:
-      "Aşağıdaki asistan yalnızca bu sitedeki CV verisini kullanarak yanıt verir.",
   },
   chat: {
     title: "CV Asistanı",
@@ -110,7 +106,6 @@ export const tr: Messages = {
       "Hangi bölümde okuyor?",
       "İletişim bilgisi var mı?",
     ],
-    disclaimer: "Yanıtlar yalnızca CV verisine dayanır.",
   },
   project: {
     personal: "Kişisel proje",

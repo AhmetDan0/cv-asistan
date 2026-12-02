@@ -171,10 +171,6 @@ export function ChatPanel({
           </svg>
         </button>
       </form>
-
-      <p className="border-t border-line px-5 py-2.5 font-mono text-[9px] uppercase tracking-[0.14em] text-ink-soft">
-        {m.disclaimer}
-      </p>
     </div>
   );
 }
