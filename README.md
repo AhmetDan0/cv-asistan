@@ -1,5 +1,7 @@
 # Ahmet Danişmant — Portfolyo + CV Asistanı
 
+**Canlı site:** https://cv-asistan.onrender.com
+
 Boğaziçi Üniversitesi Yönetim Bilişim Sistemleri öğrencisi Ahmet Danişmant için
 hazırlanmış, CV bilgilerini estetik bir portfolyo olarak sunan ve bu bilgileri
 kullanarak soruları yanıtlayan bir yapay zekâ asistanı içeren site.
